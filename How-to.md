@@ -47,4 +47,10 @@ export TESTFLAGS=--gtest_filter=<test_suite>.<test_case>
 (make|ninja) em_test
 bin/em_test --gtest_filter=<test_suite>.<test_case>
 ```
+## Global .gitignore
+Don't clutter up project `.gitignore` with unnecessary stuff like IDE configs, logs, etc.  
+Use global `~/.gitexcludes`
+```
+git config --global core.excludesfile ~/.gitexcludes
+```
 

@@ -1,8 +1,11 @@
 # How to make changes to the master
 ### Create a new feature branch
 ```
-git checkout -b feature-test_feature
+git checkout -b feature/test_feature
 ```
+`feature/<task-name>` - used for regular development branches  
+`bug/<task-name>` - used for bug fix branches
+
 ### Rebase to master
 ```
 git rebase master

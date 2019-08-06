@@ -1,7 +1,7 @@
 # How to make changes to the master
 ### Create a new feature branch
 ```
-git checkout -b feature/test_feature
+git checkout -b feature/test-feature
 ```
 `feature/<task-name>` - used for regular development branches  
 `bug/<task-name>` - used for bug fix branches
@@ -16,7 +16,7 @@ git rebase -i master
 ```
 ### Push feature branch to GitHub
 ```
-git push -u origin feature-test_feature
+git push -u origin feature/test-feature
 ```
 ### Pull request 
 Go to GitHub and create a pull request.  
@@ -36,5 +36,5 @@ Checkout to master, pull latest changes with pull request merge and delete the l
 ```
 git checkout master
 git pull
-git branch -d feature-test_feature
+git branch -d feature/test-feature
 ```

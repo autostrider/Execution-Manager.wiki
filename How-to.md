@@ -53,4 +53,8 @@ Use global `~/.gitexcludes`
 ```
 git config --global core.excludesfile ~/.gitexcludes
 ```
+### Contribution
+```
+git ls-files | grep -v tools | xargs -n1 git blame --line-porcelain | sed -n 's/^author //p' | sort -f | uniq -ic | sort -nr
+```
 

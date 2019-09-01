@@ -2,6 +2,22 @@
 ```
 git config --global user.name "John Doe"
 git config --global user.email johndoe@example.com
+
+Difftool
+# Add the following to your .gitconfig file.
+[diff]
+    tool = meld
+[difftool]
+    prompt = false
+[difftool "meld"]
+    cmd = meld "$LOCAL" "$REMOTE"
+
+Merge tool
+# Add the following to your .gitconfig file.
+[merge]
+    tool = meld
+[mergetool "meld"]
+    cmd = meld "$LOCAL" "$BASE" "$REMOTE" --output "$MERGED"
 ```
 ## Clone with submodules
 ```

@@ -20,6 +20,8 @@ Difftool
     prompt = false
 [difftool "meld"]
     cmd = meld "$LOCAL" "$REMOTE"
+[core]
+    editor = gedit
 
 Merge tool
 # Add the following to your .gitconfig file.

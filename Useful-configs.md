@@ -28,9 +28,9 @@ git config --global user.email johndoe@example.com
 ```
 
 ## Useful terminal stuff
-```
-Open ~/.bashrc file using a text editor and add the following lines in the end:
 
+Open ~/.bashrc file using a text editor and add the following lines in the end:
+```bash
 alias repo='cd ~/Execution-Manager'
 alias gs='git status'
 alias gb='git branch'

@@ -11,9 +11,8 @@ git config --global user.name "John Doe"
 git config --global user.email johndoe@example.com
 ```
 
-### usefult .gitconfig
+### useful .gitconfig update.
 ```
-Difftool
 [diff]
     tool = meld
 [difftool]
